@@ -10,7 +10,7 @@
   "author": "Gustavo Cardoso",
   "license": "ISC",
   "devDependencies": {
-    "jest": "^27.2.2",
+    "jest": "^30.4.2",
     "playwright": "^1.15.0"
   }
 }
